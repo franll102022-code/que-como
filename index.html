@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qué como</title>
+<meta name="theme-color" content="#0b0b0c">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--sf:#f3f3f4;--ink:#0b0b0c;--mute:#6b6b70;--line:#e4e4e7;--btn:#0b0b0c;--btn-ink:#fff;--acc:#ff5a1f;--ok:#15803d;--bad:#dc2626;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0c;--sf:#1a1a1c;--ink:#f5f5f6;--mute:#9a9aa0;--line:#2a2a2d;--btn:#fff;--btn-ink:#0b0b0c;--acc:#ff7a45;--ok:#4ade80;--bad:#f87171;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 'Plus Jakarta Sans',system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:18px 18px 56px}
+h1{font-size:36px;line-height:1.08;font-weight:800;letter-spacing:-.03em;margin:16px 0 6px}
+h2{font-size:22px;line-height:1.2;font-weight:800;margin:0 0 10px;letter-spacing:-.02em}
+.sub,.note{color:var(--mute)}.sub{margin:0 0 18px}.note{font-size:13px}
+button,label{font-family:inherit;cursor:pointer}
+.chip,.pill{border:0;background:var(--sf);color:var(--ink);border-radius:99px;padding:10px 16px;font-size:14px;font-weight:700}
+.pill[aria-pressed=true]{background:var(--btn);color:var(--btn-ink)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:block;width:100%;box-sizing:border-box;border:0;border-radius:99px;background:var(--btn);color:var(--btn-ink);font-size:18px;font-weight:800;padding:18px;text-align:center;margin-top:18px}
+.choice{display:block;width:100%;text-align:left;border:0;background:var(--sf);color:var(--ink);border-radius:24px;padding:22px;margin-top:12px}
+.choice .ic{font-size:40px}.choice b{display:block;font-size:22px;font-weight:800;margin:6px 0 2px}.choice span{color:var(--mute);font-size:15px}
+.opt{display:flex;justify-content:space-between;align-items:center;margin:18px 0;font-weight:800}
+.step{display:flex;align-items:center;gap:14px}.step button{width:44px;height:44px;border-radius:50%;border:0;background:var(--sf);color:var(--ink);font-size:22px;font-weight:800}.step b{font-size:22px;min-width:24px;text-align:center}
+.grp{margin:20px 0}.grp>label{display:block;font-weight:800;margin-bottom:2px}.grp .note{margin:0 0 8px}
+textarea,input[type=text]{width:100%;box-sizing:border-box;font:inherit;color:var(--ink);background:var(--sf);border:0;border-radius:18px;padding:14px;margin-top:10px}
+textarea{min-height:76px;resize:none}
+.top{display:flex;gap:8px;margin-bottom:4px}
+.bot{padding:12px 16px;border-radius:20px;margin:12px 0;max-width:92%;background:var(--sf);border-bottom-left-radius:6px}
+.card{background:var(--sf);border-radius:24px;padding:18px;margin:12px 0}
+.dh{display:flex;gap:12px;align-items:center}.dh .e{font-size:38px}.dh h3{margin:0;font-size:19px;line-height:1.2;font-weight:800}
+.kc{font-size:14px;color:var(--mute);margin-top:12px}.kc b{font-size:34px;font-weight:800;color:var(--ink);letter-spacing:-.03em}.kc b.over{color:var(--bad)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tag{background:var(--bg);border-radius:99px;padding:3px 11px;font-size:13px;font-weight:700}.tag.miss{color:var(--bad)}
+details{margin-top:12px}summary{cursor:pointer;font-weight:700;color:var(--mute)}
+.day{display:flex;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.day:first-of-type{border-top:0}
+.day .e{font-size:28px}.day small{display:block;color:var(--mute);font-weight:700}.day .pl{flex:1;font-weight:700}
+.day span.v{text-align:right;font-weight:700;white-space:pre-line;font-size:14px}.day button{border:0;background:var(--bg);color:var(--ink);border-radius:50%;width:36px;height:36px;font-size:16px}
+.ing{display:flex;justify-content:space-between;padding:4px 0;font-size:14px}
+.buy{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.total{display:flex;justify-content:space-between;font-size:22px;font-weight:800;padding-top:14px;border-top:2px solid var(--ink);margin-top:6px}
+.ok{color:var(--ok);font-weight:800}.bad{color:var(--bad);font-weight:800}
+.qs{display:flex;gap:8px;overflow-x:auto;margin:10px -18px 0;padding:0 18px 4px;scrollbar-width:none}.qs .chip{white-space:nowrap;flex:0 0 auto}
+.ad{border:1px dashed var(--line);border-radius:16px;padding:12px;text-align:center;color:var(--mute);font-size:12px;margin:18px 0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<section id="home">
+<h1>Qué como</h1>
+<p class="sub">Elegí qué necesitás hoy:</p>
+<button class="choice" data-go="m1"><div class="ic">🧺</div><b>Tengo cosas en casa</b><span>Tocá lo que tenés y te digo qué cocinar hoy, con calorías y lo que te falta comprar.</span></button>
+<button class="choice" data-go="m2"><div class="ic">📅</div><b>Armame la semana</b><span>Menú de 7 días con calorías, precio de cada comida y lista de compras.</span></button>
+</section>
+
+<section id="m1" hidden>
+<div class="top"><button class="chip" data-go="home">← Inicio</button></div>
+<h1>Tengo cosas en casa</h1>
+<p class="sub">Tocá todo lo que tenés. Aceite, harina y pan rallado los doy por sentados.</p>
+<div class="pills" id="have"></div>
+<div class="opt"><span>👥 Para cuántos</span><div class="step"><button data-p="-1" aria-label="Menos">−</button><b id="p1">2</b><button data-p="1" aria-label="Más">+</button></div></div>
+<div class="opt"><span>⏱ Solo platos rápidos (hasta 25 min)</span><button class="pill" id="q1" aria-pressed="false">No</button></div>
+<p class="bad" id="e1"></p>
+<button class="btn" id="go1" style="margin-top:0">Qué cocino</button>
+</section>
+
+<section id="m2" hidden>
+<div class="top"><button class="chip" data-go="home">← Inicio</button></div>
+<h1>Armame la semana</h1>
+<p class="sub">Una comida principal por día. Podés dejar todo como está.</p>
+<div class="opt"><span>👥 Para cuántos</span><div class="step"><button data-p="-1" aria-label="Menos">−</button><b id="p2">2</b><button data-p="1" aria-label="Más">+</button></div></div>
+<div class="grp"><label>🔥 Calorías por plato (por persona)</label><p class="note">Si no sabés, dejá “Sin tope”.</p><div class="pills" id="kc"></div></div>
+<div class="grp"><label>💰 Presupuesto de la semana</label><p class="note">Cuenta la compra de las 7 comidas. Si no sabés, dejá “Sin tope”.</p><div class="pills" id="pr"></div></div>
+<div class="grp"><label>🍽️ Qué querés comer</label><p class="note">Opcional. Tocá lo que prefieras.</p><div class="pills" id="inc"></div></div>
+<button class="btn" id="go2">Armar mi semana</button>
+</section>
+
+<section id="res" hidden>
+<div class="top"><button class="chip" id="rback">← Cambiar</button><button class="chip" data-go="home">Inicio</button></div>
+<div id="out" aria-live="polite"></div>
+</section>
+
+<div class="ad">Espacio para anuncio.</div>
+<p class="note" id="estado"></p>
+<p class="note">Calorías calculadas con una tabla nutricional y precios de supermercados argentinos. Son estimaciones: tu supermercado puede variar.</p>
+</main>
+<script src="engine.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+function h(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+const fmt=n=>'$'+new Intl.NumberFormat('es-AR',{maximumFractionDigits:0}).format(Math.round(n||0));
+const tog=(a,v)=>{const i=a.indexOf(v);i<0?a.push(v):a.splice(i,1)};
+let E=null,S={pers:2,kcal:0,presu:0,inc:[],tengo:[],quick:false,plan:null,seed:1,mode:'home'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('qc-app')||'{}'),{tengo:[],plan:null,mode:'home'})}catch(e){}
+const save=()=>{try{localStorage.setItem('qc-app',JSON.stringify({pers:S.pers,kcal:S.kcal,presu:S.presu,inc:S.inc,quick:S.quick}))}catch(e){}};
+const TENGO=[['🍗 Pollo',['pechuga','pata_muslo']],['🥩 Carne picada',['carne_picada']],['🥩 Bife o milanesa',['bola_lomo']],['🥩 Paleta',['paleta']],['🍖 Asado',['asado']],['🐟 Merluza',['merluza']],['🥫 Atún',['atun']],['🥚 Huevos',['huevos']],['🍚 Arroz',['arroz']],['🍝 Fideos',['fideos']],['🌽 Polenta',['polenta']],['🫘 Lentejas',['lentejas']],['🥔 Papa',['papa']],['🎃 Zapallo',['zapallo']],['🥕 Zanahoria',['zanahoria']],['🧅 Cebolla',['cebolla']],['🍅 Tomate',['tomate']],['🫑 Morrón',['morron']],['🥬 Acelga',['acelga']],['🥬 Lechuga',['lechuga']],['🥫 Tomate triturado',['tomate_tri']],['🍞 Pan',['pan']],['🧀 Queso',['muzzarella','queso_cremoso']],['🥛 Leche',['leche']]];
+function go(v){S.mode=v;['home','m1','m2','res'].forEach(x=>$('#'+x).hidden=x!==v);window.scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+function pills(id,opts,get,set,multi){
+  const box=$(id);box.replaceChildren();
+  const paint=()=>[...box.children].forEach((x,i)=>x.setAttribute('aria-pressed',multi?get().includes(opts[i][1]):get()===opts[i][1]));
+  opts.forEach(([l,v])=>{const b=h('button','pill',l);b.onclick=()=>{set(v);paint();save()};box.appendChild(b)});paint();
+}
+function pp(d){S.pers=Math.max(1,Math.min(12,S.pers+d));$('#p1').textContent=$('#p2').textContent=S.pers;save()}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>pp(+b.dataset.p));
+function qk(){$('#q1').textContent=S.quick?'Sí':'No';$('#q1').setAttribute('aria-pressed',S.quick);save()}
+$('#q1').onclick=()=>{S.quick=!S.quick;qk()};
+function tags(arr,cls){const d=h('div','meta');(arr||[]).filter(Boolean).forEach(t=>d.appendChild(h('span','tag'+(cls?' '+cls:''),t)));return d}
+const nom=k=>E.ING[k].nombre;
+function detalle(r){
+  const d=h('details');d.appendChild(h('summary',null,'Ingredientes para '+S.pers+(S.pers==1?' persona':' personas')));
+  r.ing.forEach(x=>{const row=h('div','ing');row.appendChild(h('span',null,nom(x.k)));row.appendChild(h('span',null,Math.round(x.g*S.pers)+' g'));d.appendChild(row)});
+  if(r.extra)d.appendChild(h('p','note','Además: '+r.extra+'.'));d.appendChild(h('p','note','Tiempo aproximado: '+r.min+' min.'));return d;
+}
+function enCasa(){
+  const out=$('#out');out.replaceChildren();
+  if(!S.tengo.length){$('#e1').textContent='Tocá al menos una cosa que tengas.';return}
+  $('#e1').textContent='';
+  const sug=E.sugerir(S.tengo,{pers:S.pers,rapido:S.quick});
+  out.appendChild(h('div','bot',sug[0]&&sug[0].cobertura>=0.99?'¡Con lo que tenés ya podés cocinar!':'Esto es lo que más se acerca a lo que tenés.'));
+  if(!sug.length)out.appendChild(h('p','note','No hay platos rápidos con esos ingredientes. Probá sin el filtro de rápidos.'));
+  sug.forEach(s=>{
+    const r=s.r,c=h('div','card'),hd=h('div','dh');hd.appendChild(h('div','e',r.emoji));hd.appendChild(h('h3',null,r.nombre));c.appendChild(hd);
+    const kc=h('div','kc');kc.appendChild(h('b',null,'~'+r.kcal));kc.appendChild(document.createTextNode(' kcal por persona'));c.appendChild(kc);
+    c.appendChild(tags([r.min+' min',r.prot+' g proteína',s.falta.length?'Te falta ~'+fmt(s.costoFalta):'No gastás nada']));
+    if(s.tiene.length){c.appendChild(h('span','note','Usa lo que tenés:'));c.appendChild(tags(s.tiene.map(x=>nom(x.k))))}
+    if(s.falta.length){c.appendChild(h('span','note','Te falta:'));c.appendChild(tags(s.falta.map(x=>nom(x.k)+' '+Math.round(x.g*S.pers)+' g'),'miss'))}
+    c.appendChild(detalle(r));out.appendChild(c);
+  });
+  go('res');
+}
+function semana(msg){
+  const out=$('#out'),P=S.plan;out.replaceChildren();
+  if(msg)out.appendChild(h('div','bot',msg));
+  const cp=E.compra(P,S.pers),c=h('div','card');c.appendChild(h('h2',null,'Tu semana'));let ks=0;
+  P.forEach((id,d)=>{
+    const r=E.recetas[id],row=h('div','day');row.appendChild(h('div','e',r.emoji));
+    const m=h('div','pl');m.appendChild(h('small',null,E.DIAS[d]));m.appendChild(document.createTextNode(r.nombre));row.appendChild(m);
+    const v=h('span','v','~'+r.kcal+' kcal\n~'+fmt(E.costo(r,S.pers)));if(S.kcal&&r.kcal>S.kcal)v.className+=' bad';row.appendChild(v);
+    const b=h('button',null,'↻');b.title='Cambiar este día';b.setAttribute('aria-label','Cambiar '+E.DIAS[d]);b.onclick=()=>{const p=E.cambiarDia(S.plan,d,'azar',{pers:S.pers,kcalMax:S.kcal,seed:Date.now()});if(p){S.plan=p;semana('Cambié el '+E.DIAS[d].toLowerCase()+'.')}};row.appendChild(b);
+    c.appendChild(row);const dt=detalle(r);dt.style.margin='0 0 8px 46px';c.appendChild(dt);ks+=r.kcal;
+  });
+  c.appendChild(h('p','note','Promedio: ~'+Math.round(ks/7/5)*5+' kcal por persona y por comida. El costo de cada día es solo lo que usás de cada ingrediente.'));out.appendChild(c);
+  const b=h('div','card');b.appendChild(h('h2',null,'Qué comprar'));
+  cp.filas.forEach(f=>{const row=h('div','buy');row.appendChild(h('div',null,f.texto));row.appendChild(h('b',null,(f.conf==='baja'?'~':'')+fmt(f.precio)));b.appendChild(row)});
+  const t=h('div','total');t.appendChild(h('span',null,'Total aprox.'));t.appendChild(h('span',null,'~'+fmt(cp.total)));b.appendChild(t);
+  b.appendChild(h('p','note','Las cantidades se redondean a lo que se vende (paquetes enteros; carnes y verduras de a 250 g), así que puede sobrar algo. Con “~” el precio es menos confiable.'));
+  if(S.presu){const d=S.presu-cp.total;b.appendChild(h('p',d>=0?'ok':'bad',d>=0?'Te sobran ~'+fmt(d)+' de tu presupuesto.':'Te pasás ~'+fmt(-d)+' del presupuesto: con estas recetas no hay una semana más barata. Probá con menos personas o sin tope.'))}
+  if(cp.desp.length){const dd=h('details');dd.appendChild(h('summary',null,'Despensa (si no tenés): no suma al total'));cp.desp.forEach(f=>{const row=h('div','buy');row.appendChild(h('div',null,f.texto));row.appendChild(h('span',null,fmt(f.precio)));dd.appendChild(row)});b.appendChild(dd)}
+  out.appendChild(b);
+  const fp=h('div','qs');
+  [['Más barato','barato'],['Menos calorías','kcal'],['Más proteína','prot']].forEach(([t,m])=>{const x=h('button','chip',t);x.onclick=()=>{const r=E.mejorar(S.plan,m,{pers:S.pers,kcalMax:S.kcal});if(r){S.plan=r.plan;semana('Cambié '+E.DIAS[r.dia]+'.')}else semana('No encontré un cambio para eso.')};fp.appendChild(x)});
+  const ot=h('button','chip','🎲 Otro menú');ot.onclick=()=>{S.seed=Date.now();armarSemana()};fp.appendChild(ot);out.appendChild(fp);
+  const bx=h('div','card'),ta=h('textarea');bx.appendChild(h('b',null,'¿Querés cambiar algo puntual?'));ta.placeholder='Ej: poné milanesas el martes · sacá el viernes · sin pescado';bx.appendChild(ta);
+  const bt=h('button','btn','Cambiar');bt.onclick=()=>{const v=ta.value.trim();if(!v)return;const r=E.interpretar(v,S.plan,{pers:S.pers,kcalMax:S.kcal});S.plan=r.plan;semana(r.msg)};bx.appendChild(bt);out.appendChild(bx);
+  go('res');
+}
+function armarSemana(){
+  const r=E.armar({pers:S.pers,presu:S.presu,kcalMax:S.kcal,inc:S.inc,seed:S.seed});S.plan=r.plan;
+  semana(r.relajado?'Pocas recetas entran en ese tope de calorías, así que armé la semana con las más livianas.':'¡Listo! Tocá ↻ para cambiar un día.');
+}
+$('#go1').onclick=enCasa;$('#go2').onclick=()=>{S.seed=Date.now();armarSemana()};
+$('#rback').onclick=()=>go(S.tengo.length&&!S.plan?'m1':S.plan?'m2':'home');
+function iniciar(ING,REC,PRE){
+  E=Motor.crear(ING,REC,PRE);
+  pills('#have',TENGO.map(([l,ks])=>[l,ks.join(',')]),()=>TENGO.filter(([l,ks])=>ks.every(k=>S.tengo.includes(k))).map(([l,ks])=>ks.join(',')),v=>{const ks=v.split(',');ks.every(k=>S.tengo.includes(k))?S.tengo=S.tengo.filter(k=>!ks.includes(k)):ks.forEach(k=>{if(!S.tengo.includes(k))S.tengo.push(k)})},1);
+  pills('#kc',[['Sin tope',0],['400',400],['500',500],['600',600],['700',700]],()=>S.kcal,v=>S.kcal=v);
+  pills('#pr',[['Sin tope',0],['$50.000',50000],['$80.000',80000],['$120.000',120000],['$200.000',200000]],()=>S.presu,v=>S.presu=v);
+  pills('#inc',[['🍗 Pollo','pollo'],['🥩 Carne','carne'],['🐟 Pescado','pescado'],['🍝 Pasta','pasta'],['🍚 Arroz','arroz'],['🥦 Verduras','verduras'],['🥚 Huevos','huevos'],['🫘 Legumbres','legumbres'],['🥬 Vegetariano','vegetariano']],()=>S.inc,v=>tog(S.inc,v),1);
+  pp(0);qk();
+  const dias=Math.floor((Date.now()-new Date(PRE.fecha+'T12:00:00'))/864e5),reales=Object.values(PRE.items).filter(x=>x.fuente==='precios_claros').length,tot=Object.keys(PRE.items).length;
+  const f=PRE.fecha.split('-').reverse().join('/');
+  $('#estado').textContent=(reales?'Precios de Precios Claros (Secretaría de Comercio) del '+f+': '+reales+' de '+tot+' ingredientes.':'Precios de referencia cargados a mano el '+f+' (todavía no se activó la actualización automática).')+(dias>3?' ⚠️ Tienen '+dias+' días: la actualización automática no corrió.':'');
+}
+Promise.all(['ingredientes','recetas','precios'].map(n=>fetch('data/'+n+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b,c])=>iniciar(a,b,c)).catch(()=>{$('#home').replaceChildren(h('h1',null,'No pude cargar los datos'),h('p','sub','Abrí la app desde su dirección de GitHub Pages, o con "python3 -m http.server" en la carpeta. No funciona abriendo el archivo directo.'))});
+</script>
+</body>
+</html>

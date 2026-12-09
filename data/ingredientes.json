@@ -1,0 +1,496 @@
+{
+ "pechuga": {
+  "nombre": "Pechuga de pollo",
+  "kcal": 120,
+  "prot": 23,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "pechuga"
+  ],
+  "exclude": "milanesa|empanad|nugget|hambur|rebozad|cocid|ahumad|fiambre|jamon|pate|relleno|patitas",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 12000,
+  "confianza": "media"
+ },
+ "pata_muslo": {
+  "nombre": "Pata muslo de pollo",
+  "kcal": 160,
+  "prot": 16,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "pata.?muslo|pata y muslo"
+  ],
+  "exclude": "milanesa|empanad|nugget|rebozad|cocid|ahumad|deshues",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 9500,
+  "confianza": "baja"
+ },
+ "carne_picada": {
+  "nombre": "Carne picada común",
+  "kcal": 230,
+  "prot": 18,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "carne picada|picada comun|carne molida"
+  ],
+  "exclude": "especial|pollo|cerdo|hambur|desgras|medallon",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 15200,
+  "confianza": "media"
+ },
+ "bola_lomo": {
+  "nombre": "Bola de lomo o nalga",
+  "kcal": 140,
+  "prot": 22,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "bola de lomo|nalga"
+  ],
+  "exclude": "milanesa|hambur|cocid|cerdo|fiambre|rebozad",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 23700,
+  "confianza": "media"
+ },
+ "paleta": {
+  "nombre": "Paleta",
+  "kcal": 170,
+  "prot": 20,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "\\bpaleta\\b"
+  ],
+  "exclude": "cerdo|jamon|cocid|ahumad|fiambre|pollo",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 20700,
+  "confianza": "media"
+ },
+ "asado": {
+  "nombre": "Asado",
+  "kcal": 270,
+  "prot": 17,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "\\basado\\b"
+  ],
+  "exclude": "cerdo|pollo|conserva|hierro|tira de",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 23200,
+  "confianza": "media"
+ },
+ "merluza": {
+  "nombre": "Filet de merluza",
+  "kcal": 90,
+  "prot": 17,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "filet.*merluza|merluza.*filet|filete.*merluza"
+  ],
+  "exclude": "rebozad|empanad|milanesa|medallon|bastoncit|crocante|apanad|ahumad|nugget",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 14500,
+  "confianza": "baja"
+ },
+ "atun": {
+  "nombre": "Atún en lata (170 g)",
+  "kcal": 130,
+  "prot": 24,
+  "tipo": "p",
+  "pack": 170,
+  "despensa": false,
+  "include": [
+   "\\batun\\b"
+  ],
+  "exclude": "pate|ensalada|empanad|mayonesa|tartar|gato|perro|mascota",
+  "peso_g": [
+   140,
+   200
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 12352.94117647059,
+  "confianza": "media"
+ },
+ "huevos": {
+  "nombre": "Huevos (docena)",
+  "kcal": 143,
+  "prot": 12.5,
+  "tipo": "p",
+  "pack": 600,
+  "despensa": false,
+  "include": [
+   "huevo"
+  ],
+  "exclude": "chocolate|pascua|sorpresa|kinder|codorniz|polvo|pasta|fideo|tallar|rellen|mayonesa|pure",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 11000,
+  "confianza": "media"
+ },
+ "arroz": {
+  "nombre": "Arroz (1 kg)",
+  "kcal": 360,
+  "prot": 7,
+  "tipo": "p",
+  "pack": 1000,
+  "despensa": false,
+  "include": [
+   "\\barroz\\b"
+  ],
+  "exclude": "integral|parboil|basmati|yamani|galleta|tortita|harina|leche|cereal|snack|mix|sushi|aceite|risotto|bebida|rellen",
+  "peso_g": [
+   900,
+   1100
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 4500,
+  "confianza": "media"
+ },
+ "fideos": {
+  "nombre": "Fideos secos (500 g)",
+  "kcal": 365,
+  "prot": 12,
+  "tipo": "p",
+  "pack": 500,
+  "despensa": false,
+  "include": [
+   "fideo|tallarin|spaghetti|espagueti|mostachol|tirabuz|moñito|penne"
+  ],
+  "exclude": "instantan|sopa|arroz|integral|huevo|rellen|ravio|noodle|noqui|sin tacc|salsa|sabor",
+  "peso_g": [
+   450,
+   550
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 6440,
+  "confianza": "media"
+ },
+ "polenta": {
+  "nombre": "Polenta (500 g)",
+  "kcal": 355,
+  "prot": 8,
+  "tipo": "p",
+  "pack": 500,
+  "despensa": false,
+  "include": [
+   "polenta|harina de maiz"
+  ],
+  "exclude": "instant|sin tacc|salsa",
+  "peso_g": [
+   400,
+   600
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 2800,
+  "confianza": "media"
+ },
+ "lentejas": {
+  "nombre": "Lentejas en lata (350 g)",
+  "kcal": 100,
+  "prot": 7,
+  "tipo": "p",
+  "pack": 350,
+  "despensa": false,
+  "include": [
+   "lentej"
+  ],
+  "exclude": "seca|salsa|sopa|harina|snack",
+  "peso_g": [
+   300,
+   420
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 2429,
+  "confianza": "media"
+ },
+ "papa": {
+  "nombre": "Papa",
+  "kcal": 77,
+  "prot": 2,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "\\bpapa\\b|papa negra|papa blanca"
+  ],
+  "exclude": "frita|prefrita|noqui|pure|bastoncito|lays|snack|congelad|deshidrat|knorr|copos|salame|palito|hambur|rellen|pringles",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 3300,
+  "confianza": "media"
+ },
+ "zapallo": {
+  "nombre": "Zapallo",
+  "kcal": 26,
+  "prot": 1,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "zapallo"
+  ],
+  "exclude": "zapallito|conserva|lata|pure|semilla|sopa|rellen",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 4560,
+  "confianza": "media"
+ },
+ "zanahoria": {
+  "nombre": "Zanahoria",
+  "kcal": 41,
+  "prot": 1,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "zanahoria"
+  ],
+  "exclude": "conserva|lata|jugo|rallad|congelad|snack|baby|pure",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 2900,
+  "confianza": "media"
+ },
+ "cebolla": {
+  "nombre": "Cebolla",
+  "kcal": 40,
+  "prot": 1,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "\\bcebolla\\b"
+  ],
+  "exclude": "verdeo|frita|deshidrat|polvo|conserva|perlita|morada|crocante|aros|congelad|sopa",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 3400,
+  "confianza": "media"
+ },
+ "tomate": {
+  "nombre": "Tomate perita",
+  "kcal": 18,
+  "prot": 1,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "tomate"
+  ],
+  "exclude": "triturad|pure|salsa|cubeteado|lata|pelado|conserva|seco|pasta|ketchup|extracto|cherry|sopa|jugo|sin tacc",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 4600,
+  "confianza": "media"
+ },
+ "morron": {
+  "nombre": "Morrón rojo",
+  "kcal": 30,
+  "prot": 1,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "morron|pimiento"
+  ],
+  "exclude": "conserva|lata|asado|frasco|picante|molido|pimenton|polvo|relleno|deshidr|verde|amarillo",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 10675,
+  "confianza": "media"
+ },
+ "acelga": {
+  "nombre": "Acelga (paquete)",
+  "kcal": 20,
+  "prot": 2,
+  "tipo": "p",
+  "pack": 500,
+  "despensa": false,
+  "include": [
+   "acelga"
+  ],
+  "exclude": "congelad|conserva|tarta|pascualina|lata|frasco|espinaca|empanad",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 4600,
+  "confianza": "baja"
+ },
+ "lechuga": {
+  "nombre": "Lechuga",
+  "kcal": 15,
+  "prot": 1.4,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "lechuga"
+  ],
+  "exclude": "sandwich|hamburg|congelad|salsa|aderezo|mix|snack",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 4500,
+  "confianza": "baja"
+ },
+ "tomate_tri": {
+  "nombre": "Tomate triturado (520 g)",
+  "kcal": 32,
+  "prot": 1.5,
+  "tipo": "p",
+  "pack": 520,
+  "despensa": false,
+  "include": [
+   "tomate triturado|tomates triturados|triturado de tomate"
+  ],
+  "exclude": "organico|picante",
+  "peso_g": [
+   350,
+   600
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 3269,
+  "confianza": "media"
+ },
+ "pan": {
+  "nombre": "Pan",
+  "kcal": 265,
+  "prot": 9,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "\\bpan (frances|comun|criollo)\\b|pan por kilo|pan de mesa"
+  ],
+  "exclude": "lactal|rallado|dulce|integral|hamburguesa|pancho|sandwich|pre.?pizza|tostad|salvado|miga",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 6200,
+  "confianza": "media"
+ },
+ "pan_rallado": {
+  "nombre": "Pan rallado (500 g)",
+  "kcal": 395,
+  "prot": 12,
+  "tipo": "p",
+  "pack": 500,
+  "despensa": true,
+  "include": [
+   "pan rallado|rallado de pan"
+  ],
+  "exclude": "rebozador|queso|sin tacc|condimentado",
+  "peso_g": [
+   400,
+   1100
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 3600,
+  "confianza": "baja"
+ },
+ "harina": {
+  "nombre": "Harina (1 kg)",
+  "kcal": 364,
+  "prot": 10,
+  "tipo": "p",
+  "pack": 1000,
+  "despensa": true,
+  "include": [
+   "harina de trigo|harina 000|harina 0000|harina comun|harina 0\\b"
+  ],
+  "exclude": "integral|leudante|maiz|sin tacc|pizza|torta|premezcla|mezcla",
+  "peso_g": [
+   900,
+   1100
+  ],
+  "densidad": 1.0,
+  "precio_ref_kg": 2500,
+  "confianza": "media"
+ },
+ "aceite": {
+  "nombre": "Aceite de girasol (1,5 L)",
+  "kcal": 884,
+  "prot": 0,
+  "tipo": "p",
+  "pack": 1380,
+  "despensa": true,
+  "include": [
+   "aceite de girasol|aceite girasol|aceite mezcla"
+  ],
+  "exclude": "oliva|spray|maiz|soja|capilar|aerosol",
+  "peso_g": [
+   800,
+   2000
+  ],
+  "densidad": 0.92,
+  "precio_ref_kg": 5870,
+  "confianza": "media"
+ },
+ "leche": {
+  "nombre": "Leche (1 L)",
+  "kcal": 61,
+  "prot": 3.3,
+  "tipo": "p",
+  "pack": 1030,
+  "despensa": false,
+  "include": [
+   "leche (entera|fortificada|larga vida|ultra|uat|clasica|parcialmente)"
+  ],
+  "exclude": "descremada|polvo|condensada|chocolate|dulce|deslactos|sin lactosa|cultivada|cultivo|coco|almendra|soja|avena|crema",
+  "peso_g": [
+   900,
+   1100
+  ],
+  "densidad": 1.03,
+  "precio_ref_kg": 3330,
+  "confianza": "media"
+ },
+ "muzzarella": {
+  "nombre": "Muzzarella",
+  "kcal": 280,
+  "prot": 22,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "muzzarella|mozzarella|mozarela|muzarela|muzzarela"
+  ],
+  "exclude": "rallad|cherry|sin lactosa|ensalada|pizza|prepizza|bocconcini|hambur|palito|empanad|bastoncito|snack|crema",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 16500,
+  "confianza": "baja"
+ },
+ "queso_cremoso": {
+  "nombre": "Queso cremoso",
+  "kcal": 300,
+  "prot": 18,
+  "tipo": "w",
+  "pack": 250,
+  "despensa": false,
+  "include": [
+   "queso cremoso|cremoso"
+  ],
+  "exclude": "untable|crema|philadelphia|light|descremado|para untar|sin lactosa|rallad|roquefort|queso crema|saborizado",
+  "peso_g": null,
+  "densidad": 1.0,
+  "precio_ref_kg": 13600,
+  "confianza": "baja"
+ }
+}

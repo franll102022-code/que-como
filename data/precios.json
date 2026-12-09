@@ -1,0 +1,181 @@
+{
+ "fecha": "2026-12-08",
+ "origen": "referencia",
+ "nota": "Precios de referencia cargados a mano (oct-dic 2026). El programa los reemplaza por precios de Precios Claros.",
+ "items": {
+  "pechuga": {
+   "precio_kg": 12000,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "pata_muslo": {
+   "precio_kg": 9500,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  },
+  "carne_picada": {
+   "precio_kg": 15200,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "bola_lomo": {
+   "precio_kg": 23700,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "paleta": {
+   "precio_kg": 20700,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "asado": {
+   "precio_kg": 23200,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "merluza": {
+   "precio_kg": 14500,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  },
+  "atun": {
+   "precio_kg": 12353,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "huevos": {
+   "precio_kg": 11000,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "arroz": {
+   "precio_kg": 4500,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "fideos": {
+   "precio_kg": 6440,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "polenta": {
+   "precio_kg": 2800,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "lentejas": {
+   "precio_kg": 2429,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "papa": {
+   "precio_kg": 3300,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "zapallo": {
+   "precio_kg": 4560,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "zanahoria": {
+   "precio_kg": 2900,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "cebolla": {
+   "precio_kg": 3400,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "tomate": {
+   "precio_kg": 4600,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "morron": {
+   "precio_kg": 10675,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "acelga": {
+   "precio_kg": 4600,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  },
+  "lechuga": {
+   "precio_kg": 4500,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  },
+  "tomate_tri": {
+   "precio_kg": 3269,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "pan": {
+   "precio_kg": 6200,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "pan_rallado": {
+   "precio_kg": 3600,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  },
+  "harina": {
+   "precio_kg": 2500,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "aceite": {
+   "precio_kg": 5870,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "leche": {
+   "precio_kg": 3330,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "media"
+  },
+  "muzzarella": {
+   "precio_kg": 16500,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  },
+  "queso_cremoso": {
+   "precio_kg": 13600,
+   "fuente": "referencia",
+   "muestras": 0,
+   "confianza": "baja"
+  }
+ }
+}

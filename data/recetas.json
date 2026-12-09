@@ -1,0 +1,794 @@
+[
+ {
+  "nombre": "Milanesas de carne con puré",
+  "emoji": "🥩",
+  "min": 40,
+  "ing": [
+   {
+    "k": "bola_lomo",
+    "g": 150
+   },
+   {
+    "k": "pan_rallado",
+    "g": 30
+   },
+   {
+    "k": "huevos",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 15
+   },
+   {
+    "k": "papa",
+    "g": 250
+   },
+   {
+    "k": "leche",
+    "g": 30
+   }
+  ],
+  "extra": "Sal, pimienta y perejil"
+ },
+ {
+  "nombre": "Milanesas de pollo con ensalada",
+  "emoji": "🍗",
+  "min": 30,
+  "ing": [
+   {
+    "k": "pechuga",
+    "g": 170
+   },
+   {
+    "k": "pan_rallado",
+    "g": 30
+   },
+   {
+    "k": "huevos",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 15
+   },
+   {
+    "k": "lechuga",
+    "g": 60
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   }
+  ],
+  "extra": "Sal, pimienta y limón"
+ },
+ {
+  "nombre": "Pollo al horno con papas",
+  "emoji": "🍗",
+  "min": 60,
+  "ing": [
+   {
+    "k": "pata_muslo",
+    "g": 250
+   },
+   {
+    "k": "papa",
+    "g": 250
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal, pimentón y orégano"
+ },
+ {
+  "nombre": "Arroz con pollo",
+  "emoji": "🍚",
+  "min": 35,
+  "ing": [
+   {
+    "k": "pechuga",
+    "g": 130
+   },
+   {
+    "k": "arroz",
+    "g": 80
+   },
+   {
+    "k": "morron",
+    "g": 50
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "zanahoria",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal y pimentón"
+ },
+ {
+  "nombre": "Fideos con tuco y carne",
+  "emoji": "🍝",
+  "min": 30,
+  "ing": [
+   {
+    "k": "fideos",
+    "g": 100
+   },
+   {
+    "k": "tomate_tri",
+    "g": 130
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "carne_picada",
+    "g": 80
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal y orégano"
+ },
+ {
+  "nombre": "Fideos con salsa y queso",
+  "emoji": "🍝",
+  "min": 25,
+  "ing": [
+   {
+    "k": "fideos",
+    "g": 100
+   },
+   {
+    "k": "tomate_tri",
+    "g": 130
+   },
+   {
+    "k": "cebolla",
+    "g": 40
+   },
+   {
+    "k": "muzzarella",
+    "g": 30
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal y albahaca"
+ },
+ {
+  "nombre": "Guiso de lentejas",
+  "emoji": "🍲",
+  "min": 45,
+  "ing": [
+   {
+    "k": "lentejas",
+    "g": 150
+   },
+   {
+    "k": "papa",
+    "g": 150
+   },
+   {
+    "k": "zanahoria",
+    "g": 70
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "paleta",
+    "g": 80
+   },
+   {
+    "k": "tomate_tri",
+    "g": 60
+   }
+  ],
+  "extra": "Sal, pimentón y laurel"
+ },
+ {
+  "nombre": "Tarta de acelga",
+  "emoji": "🥧",
+  "min": 60,
+  "ing": [
+   {
+    "k": "acelga",
+    "g": 150
+   },
+   {
+    "k": "huevos",
+    "g": 100
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "muzzarella",
+    "g": 40
+   },
+   {
+    "k": "harina",
+    "g": 60
+   },
+   {
+    "k": "aceite",
+    "g": 20
+   }
+  ],
+  "extra": "Sal y nuez moscada"
+ },
+ {
+  "nombre": "Tortilla de papas",
+  "emoji": "🥚",
+  "min": 30,
+  "ing": [
+   {
+    "k": "papa",
+    "g": 250
+   },
+   {
+    "k": "huevos",
+    "g": 150
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 20
+   }
+  ],
+  "extra": "Sal"
+ },
+ {
+  "nombre": "Pastel de papa",
+  "emoji": "🥔",
+  "min": 60,
+  "ing": [
+   {
+    "k": "carne_picada",
+    "g": 120
+   },
+   {
+    "k": "papa",
+    "g": 250
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "leche",
+    "g": 30
+   },
+   {
+    "k": "huevos",
+    "g": 25
+   }
+  ],
+  "extra": "Sal, pimienta y comino"
+ },
+ {
+  "nombre": "Hamburguesas caseras con papas",
+  "emoji": "🍔",
+  "min": 35,
+  "ing": [
+   {
+    "k": "carne_picada",
+    "g": 150
+   },
+   {
+    "k": "pan",
+    "g": 60
+   },
+   {
+    "k": "papa",
+    "g": 200
+   },
+   {
+    "k": "tomate",
+    "g": 50
+   },
+   {
+    "k": "lechuga",
+    "g": 20
+   },
+   {
+    "k": "aceite",
+    "g": 15
+   }
+  ],
+  "extra": "Sal y pimienta"
+ },
+ {
+  "nombre": "Merluza al horno con papas",
+  "emoji": "🐟",
+  "min": 40,
+  "ing": [
+   {
+    "k": "merluza",
+    "g": 180
+   },
+   {
+    "k": "papa",
+    "g": 200
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal, limón y perejil"
+ },
+ {
+  "nombre": "Merluza a la plancha con ensalada",
+  "emoji": "🐟",
+  "min": 20,
+  "ing": [
+   {
+    "k": "merluza",
+    "g": 180
+   },
+   {
+    "k": "lechuga",
+    "g": 60
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   },
+   {
+    "k": "aceite",
+    "g": 8
+   }
+  ],
+  "extra": "Sal y limón"
+ },
+ {
+  "nombre": "Revuelto de huevos con verduras",
+  "emoji": "🍳",
+  "min": 15,
+  "ing": [
+   {
+    "k": "huevos",
+    "g": 150
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   },
+   {
+    "k": "morron",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   },
+   {
+    "k": "pan",
+    "g": 50
+   }
+  ],
+  "extra": "Sal"
+ },
+ {
+  "nombre": "Polenta con salsa y carne",
+  "emoji": "🌽",
+  "min": 30,
+  "ing": [
+   {
+    "k": "polenta",
+    "g": 80
+   },
+   {
+    "k": "tomate_tri",
+    "g": 130
+   },
+   {
+    "k": "carne_picada",
+    "g": 80
+   },
+   {
+    "k": "cebolla",
+    "g": 40
+   },
+   {
+    "k": "muzzarella",
+    "g": 20
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal y orégano"
+ },
+ {
+  "nombre": "Estofado de carne con papas",
+  "emoji": "🍲",
+  "min": 90,
+  "ing": [
+   {
+    "k": "paleta",
+    "g": 150
+   },
+   {
+    "k": "papa",
+    "g": 200
+   },
+   {
+    "k": "zanahoria",
+    "g": 80
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "tomate_tri",
+    "g": 80
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal, laurel y pimentón"
+ },
+ {
+  "nombre": "Ensalada de atún, papa y huevo",
+  "emoji": "🥗",
+  "min": 20,
+  "ing": [
+   {
+    "k": "atun",
+    "g": 85
+   },
+   {
+    "k": "papa",
+    "g": 200
+   },
+   {
+    "k": "huevos",
+    "g": 50
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   },
+   {
+    "k": "lechuga",
+    "g": 50
+   }
+  ],
+  "extra": "Sal, limón y aceite de la despensa"
+ },
+ {
+  "nombre": "Zapallo relleno",
+  "emoji": "🎃",
+  "min": 60,
+  "ing": [
+   {
+    "k": "zapallo",
+    "g": 300
+   },
+   {
+    "k": "carne_picada",
+    "g": 100
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "muzzarella",
+    "g": 30
+   }
+  ],
+  "extra": "Sal y comino"
+ },
+ {
+  "nombre": "Arroz con atún y verduras",
+  "emoji": "🍚",
+  "min": 25,
+  "ing": [
+   {
+    "k": "arroz",
+    "g": 80
+   },
+   {
+    "k": "atun",
+    "g": 85
+   },
+   {
+    "k": "zanahoria",
+    "g": 50
+   },
+   {
+    "k": "morron",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 8
+   }
+  ],
+  "extra": "Sal y limón"
+ },
+ {
+  "nombre": "Pollo a la plancha con puré de zapallo",
+  "emoji": "🍗",
+  "min": 30,
+  "ing": [
+   {
+    "k": "pechuga",
+    "g": 170
+   },
+   {
+    "k": "zapallo",
+    "g": 250
+   },
+   {
+    "k": "leche",
+    "g": 30
+   }
+  ],
+  "extra": "Sal y nuez moscada"
+ },
+ {
+  "nombre": "Asado con ensalada",
+  "emoji": "🍖",
+  "min": 45,
+  "ing": [
+   {
+    "k": "asado",
+    "g": 300
+   },
+   {
+    "k": "lechuga",
+    "g": 60
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   }
+  ],
+  "extra": "Sal gruesa"
+ },
+ {
+  "nombre": "Omelette de queso con ensalada",
+  "emoji": "🍳",
+  "min": 15,
+  "ing": [
+   {
+    "k": "huevos",
+    "g": 150
+   },
+   {
+    "k": "queso_cremoso",
+    "g": 40
+   },
+   {
+    "k": "lechuga",
+    "g": 60
+   },
+   {
+    "k": "tomate",
+    "g": 100
+   },
+   {
+    "k": "aceite",
+    "g": 8
+   }
+  ],
+  "extra": "Sal"
+ },
+ {
+  "nombre": "Pizza casera",
+  "emoji": "🍕",
+  "min": 60,
+  "ing": [
+   {
+    "k": "harina",
+    "g": 150
+   },
+   {
+    "k": "muzzarella",
+    "g": 70
+   },
+   {
+    "k": "tomate_tri",
+    "g": 80
+   },
+   {
+    "k": "cebolla",
+    "g": 40
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Levadura, sal y orégano"
+ },
+ {
+  "nombre": "Ñoquis de papa con salsa",
+  "emoji": "🍝",
+  "min": 50,
+  "ing": [
+   {
+    "k": "papa",
+    "g": 250
+   },
+   {
+    "k": "harina",
+    "g": 80
+   },
+   {
+    "k": "huevos",
+    "g": 25
+   },
+   {
+    "k": "tomate_tri",
+    "g": 130
+   }
+  ],
+  "extra": "Sal y albahaca"
+ },
+ {
+  "nombre": "Pata muslo con arroz y zanahoria",
+  "emoji": "🍗",
+  "min": 45,
+  "ing": [
+   {
+    "k": "pata_muslo",
+    "g": 250
+   },
+   {
+    "k": "arroz",
+    "g": 80
+   },
+   {
+    "k": "zanahoria",
+    "g": 60
+   },
+   {
+    "k": "cebolla",
+    "g": 40
+   },
+   {
+    "k": "aceite",
+    "g": 8
+   }
+  ],
+  "extra": "Sal y pimentón"
+ },
+ {
+  "nombre": "Lentejas con arroz",
+  "emoji": "🫘",
+  "min": 40,
+  "ing": [
+   {
+    "k": "lentejas",
+    "g": 150
+   },
+   {
+    "k": "arroz",
+    "g": 60
+   },
+   {
+    "k": "cebolla",
+    "g": 50
+   },
+   {
+    "k": "zanahoria",
+    "g": 60
+   },
+   {
+    "k": "tomate_tri",
+    "g": 60
+   }
+  ],
+  "extra": "Sal y comino"
+ },
+ {
+  "nombre": "Milanesas de merluza con papas",
+  "emoji": "🐟",
+  "min": 30,
+  "ing": [
+   {
+    "k": "merluza",
+    "g": 150
+   },
+   {
+    "k": "pan_rallado",
+    "g": 30
+   },
+   {
+    "k": "huevos",
+    "g": 50
+   },
+   {
+    "k": "aceite",
+    "g": 15
+   },
+   {
+    "k": "papa",
+    "g": 200
+   }
+  ],
+  "extra": "Sal y limón"
+ },
+ {
+  "nombre": "Albóndigas con fideos",
+  "emoji": "🍝",
+  "min": 40,
+  "ing": [
+   {
+    "k": "carne_picada",
+    "g": 120
+   },
+   {
+    "k": "pan_rallado",
+    "g": 20
+   },
+   {
+    "k": "huevos",
+    "g": 25
+   },
+   {
+    "k": "fideos",
+    "g": 80
+   },
+   {
+    "k": "tomate_tri",
+    "g": 130
+   },
+   {
+    "k": "cebolla",
+    "g": 40
+   },
+   {
+    "k": "aceite",
+    "g": 10
+   }
+  ],
+  "extra": "Sal y perejil"
+ }
+]

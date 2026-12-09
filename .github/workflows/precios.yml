@@ -1,0 +1,28 @@
+name: Actualizar precios
+
+on:
+  schedule:
+    - cron: '0 9 */3 * *'   # cada 3 días, 6:00 hora Argentina
+  workflow_dispatch:        # también se puede correr a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Descargar y calcular precios
+        run: python scripts/actualizar_precios.py
+      - name: Guardar precios nuevos
+        run: |
+          git config user.name "precios-bot"
+          git config user.email "precios-bot@users.noreply.github.com"
+          git add data/precios.json
+          git diff --staged --quiet || git commit -m "Actualizar precios $(date +%F)"
+          git push
