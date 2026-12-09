@@ -7,14 +7,18 @@ Uso:
 
 Si algo falla NO toca precios.json (la app sigue con los precios anteriores) y sale con error.
 """
-import argparse, csv, io, json, os, re, statistics, sys, tempfile, unicodedata, urllib.request, zipfile
+import argparse, csv, io, json, os, re, statistics, sys, tempfile, time, unicodedata, urllib.request, zipfile
 from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 ING = RAIZ / 'data' / 'ingredientes.json'
 OUT = RAIZ / 'data' / 'precios.json'
-CKAN = 'https://datos.gob.ar/api/3/action/package_show?id=produccion-precios-claros---base-sepa'
+# Catálogos donde puede estar el dataset (se prueban en orden)
+CKANS = [
+    'https://datos.gob.ar/api/3/action/package_show?id=produccion-precios-claros---base-sepa',
+    'https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios',
+]
 UA = {'User-Agent': 'que-como-precios/1.0 (proyecto personal)'}
 # CABA y Buenos Aires. Se puede cambiar con la variable PROVINCIAS="AR-C,AR-B,AR-S"
 PROVINCIAS = set(p.strip().upper() for p in os.environ.get('PROVINCIAS', 'AR-C,AR-B').split(','))
@@ -211,25 +215,50 @@ def resumir(muestras, ing, previo):
     return items, avisos
 
 
+def con_reintentos(fn, intentos=3, espera=15, etiqueta=''):
+    ultimo = None
+    for i in range(1, intentos + 1):
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            ultimo = e
+            print(f'  intento {i}/{intentos} falló ({etiqueta}): {e}', flush=True)
+            if i < intentos:
+                time.sleep(espera * i)
+    raise ultimo
+
+
 def descargar(url, destino):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=120) as r, open(destino, 'wb') as f:
-        while True:
-            b = r.read(1 << 20)
-            if not b:
-                break
-            f.write(b)
+    def hacer():
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=180) as r, open(destino, 'wb') as f:
+            while True:
+                b = r.read(1 << 20)
+                if not b:
+                    break
+                f.write(b)
+    con_reintentos(hacer, etiqueta=url)
 
 
-def elegir_recurso():
-    req = urllib.request.Request(CKAN, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = json.load(r)
-    recs = [x for x in data['result']['resources'] if str(x.get('format', '')).lower() in ('zip', '') and x.get('url')]
-    if not recs:
-        raise RuntimeError('No encontré archivos en el dataset de Precios Claros (¿cambió el formato?).')
-    recs.sort(key=lambda x: (x.get('last_modified') or x.get('modified') or x.get('created') or ''), reverse=True)
-    return recs[0]
+def candidatos():
+    """Archivos zip del dataset, del más reciente al más viejo, de todos los catálogos."""
+    out = []
+    for api in CKANS:
+        try:
+            def pedir():
+                req = urllib.request.Request(api, headers=UA)
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    return json.load(r)
+            data = con_reintentos(pedir, etiqueta=api)
+            recs = [x for x in data['result']['resources'] if x.get('url') and (str(x.get('format', '')).lower() in ('zip', '') or str(x['url']).lower().endswith('.zip'))]
+            recs.sort(key=lambda x: (x.get('last_modified') or x.get('modified') or x.get('created') or ''), reverse=True)
+            print(f'Catálogo OK: {api} ({len(recs)} archivos)', flush=True)
+            for x in recs[:7]:
+                print('  -', x.get('name') or '(sin nombre)', x.get('last_modified') or x.get('modified') or '', x['url'], flush=True)
+            out += recs
+        except Exception as e:  # noqa: BLE001
+            print(f'Catálogo no disponible: {api} -> {e}', flush=True)
+    return out
 
 
 def main():
@@ -248,10 +277,22 @@ def main():
         if a.archivo:
             ruta = a.archivo
         else:
-            rec = elegir_recurso()
-            print('Descargando', rec.get('name') or rec['url'], flush=True)
+            cands = candidatos()
+            if not cands:
+                raise RuntimeError('Ningún catálogo de datos abiertos respondió. Mirá las líneas "Catálogo no disponible" más arriba.')
             ruta = os.path.join(tmp, 'sepa.zip')
-            descargar(rec['url'], ruta)
+            ok = False
+            for rec in cands[:4]:
+                print('Descargando', rec.get('name') or rec['url'], '->', rec['url'], flush=True)
+                try:
+                    descargar(rec['url'], ruta)
+                    zipfile.ZipFile(ruta).close()
+                    ok = True
+                    break
+                except Exception as e:  # noqa: BLE001
+                    print('  no sirvió este archivo:', e, flush=True)
+            if not ok:
+                raise RuntimeError('No pude descargar ninguno de los archivos probados. Mirá las líneas "no sirvió este archivo" más arriba.')
         with zipfile.ZipFile(ruta) as zf:
             filas = procesar_zip(zf, R, muestras)
     print(f'Filas leídas: {filas}')
