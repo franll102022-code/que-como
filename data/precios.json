@@ -1,181 +1,190 @@
 {
- "fecha": "2026-12-08",
- "origen": "referencia",
- "nota": "Precios de referencia cargados a mano (oct-dic 2026). El programa los reemplaza por precios de Precios Claros.",
+ "fecha": "2026-12-09",
+ "origen": "precios_claros",
+ "nota": "20 de 29 precios salen de Precios Claros (AR-B, AR-C); el resto son de referencia.",
  "items": {
   "pechuga": {
    "precio_kg": 12000,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-08"
   },
   "pata_muslo": {
    "precio_kg": 9500,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "baja"
+   "confianza": "baja",
+   "fecha_dato": "2026-12-08"
   },
   "carne_picada": {
    "precio_kg": 15200,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-08"
   },
   "bola_lomo": {
-   "precio_kg": 23700,
-   "fuente": "referencia",
-   "muestras": 0,
+   "precio_kg": 19990,
+   "fuente": "precios_claros",
+   "muestras": 27,
    "confianza": "media"
   },
   "paleta": {
-   "precio_kg": 20700,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 14272,
+   "fuente": "precios_claros",
+   "muestras": 44,
+   "confianza": "alta"
   },
   "asado": {
-   "precio_kg": 23200,
-   "fuente": "referencia",
-   "muestras": 0,
+   "precio_kg": 19990,
+   "fuente": "precios_claros",
+   "muestras": 17,
    "confianza": "media"
   },
   "merluza": {
    "precio_kg": 14500,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "baja"
+   "confianza": "baja",
+   "fecha_dato": "2026-12-08"
   },
   "atun": {
-   "precio_kg": 12353,
-   "fuente": "referencia",
-   "muestras": 0,
+   "precio_kg": 19759,
+   "fuente": "precios_claros",
+   "muestras": 9,
    "confianza": "media"
   },
   "huevos": {
    "precio_kg": 11000,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-08"
   },
   "arroz": {
    "precio_kg": 4500,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-08"
   },
   "fideos": {
-   "precio_kg": 6440,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 4390,
+   "fuente": "precios_claros",
+   "muestras": 280,
+   "confianza": "alta"
   },
   "polenta": {
    "precio_kg": 2800,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-08"
   },
   "lentejas": {
-   "precio_kg": 2429,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 4863,
+   "fuente": "precios_claros",
+   "muestras": 49,
+   "confianza": "alta"
   },
   "papa": {
-   "precio_kg": 3300,
-   "fuente": "referencia",
-   "muestras": 0,
+   "precio_kg": 2490,
+   "fuente": "precios_claros",
+   "muestras": 24,
    "confianza": "media"
   },
   "zapallo": {
-   "precio_kg": 4560,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 5490,
+   "fuente": "precios_claros",
+   "muestras": 48,
+   "confianza": "alta"
   },
   "zanahoria": {
-   "precio_kg": 2900,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 3990,
+   "fuente": "precios_claros",
+   "muestras": 30,
+   "confianza": "alta"
   },
   "cebolla": {
-   "precio_kg": 3400,
-   "fuente": "referencia",
-   "muestras": 0,
+   "precio_kg": 4490,
+   "fuente": "precios_claros",
+   "muestras": 26,
    "confianza": "media"
   },
   "tomate": {
-   "precio_kg": 4600,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 5990,
+   "fuente": "precios_claros",
+   "muestras": 65,
+   "confianza": "alta"
   },
   "morron": {
-   "precio_kg": 10675,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 9990,
+   "fuente": "precios_claros",
+   "muestras": 55,
+   "confianza": "alta"
   },
   "acelga": {
-   "precio_kg": 4600,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "baja"
+   "precio_kg": 9416,
+   "fuente": "precios_claros",
+   "muestras": 34,
+   "confianza": "alta"
   },
   "lechuga": {
-   "precio_kg": 4500,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "baja"
+   "precio_kg": 3990,
+   "fuente": "precios_claros",
+   "muestras": 56,
+   "confianza": "alta"
   },
   "tomate_tri": {
    "precio_kg": 3269,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-08"
   },
   "pan": {
-   "precio_kg": 6200,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 7998,
+   "fuente": "precios_claros",
+   "muestras": 41,
+   "confianza": "alta"
   },
   "pan_rallado": {
-   "precio_kg": 3600,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "baja"
+   "precio_kg": 4020,
+   "fuente": "precios_claros",
+   "muestras": 199,
+   "confianza": "alta"
   },
   "harina": {
-   "precio_kg": 2500,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 1365,
+   "fuente": "precios_claros",
+   "muestras": 59,
+   "confianza": "alta"
   },
   "aceite": {
-   "precio_kg": 5870,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 5193,
+   "fuente": "precios_claros",
+   "muestras": 121,
+   "confianza": "alta"
   },
   "leche": {
-   "precio_kg": 3330,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "media"
+   "precio_kg": 2523,
+   "fuente": "precios_claros",
+   "muestras": 86,
+   "confianza": "alta"
   },
   "muzzarella": {
    "precio_kg": 16500,
    "fuente": "referencia",
    "muestras": 0,
-   "confianza": "baja"
+   "confianza": "baja",
+   "fecha_dato": "2026-12-08"
   },
   "queso_cremoso": {
-   "precio_kg": 13600,
-   "fuente": "referencia",
-   "muestras": 0,
-   "confianza": "baja"
+   "precio_kg": 12244,
+   "fuente": "precios_claros",
+   "muestras": 11,
+   "confianza": "media"
   }
  }
 }
