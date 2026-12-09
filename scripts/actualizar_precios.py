@@ -23,6 +23,17 @@ UA = {'User-Agent': 'que-como-precios/1.0 (proyecto personal)'}
 # CABA y Buenos Aires. Se puede cambiar con la variable PROVINCIAS="AR-C,AR-B,AR-S"
 PROVINCIAS = set(p.strip().upper() for p in os.environ.get('PROVINCIAS', 'AR-C,AR-B').split(','))
 MIN_MUESTRAS = 5
+DIAG = {}  # diagnóstico por ingrediente: en qué paso se pierden las filas
+ZONA = {'filas_en_zona': 0}
+
+
+def dg(k, paso, ejemplo=None):
+    d = DIAG.setdefault(k, {'coincide': 0, 'excluido': 0, 'sin_peso': 0, 'peso_fuera_de_rango': 0, 'ok': 0, 'ejemplos': [], 'descartados': []})
+    d[paso] += 1
+    if ejemplo and paso == 'ok' and len(d['ejemplos']) < 3:
+        d['ejemplos'].append(ejemplo)
+    if ejemplo and paso != 'ok' and paso != 'coincide' and len(d['descartados']) < 2:
+        d['descartados'].append(paso + ': ' + ejemplo)
 
 
 def norm(t):
@@ -166,6 +177,7 @@ def procesar_zip(zf, R, muestras):
                 if permitidas is not None and None not in (ic, ib, isu):
                     if (r[ic].strip(), r[ib].strip(), r[isu].strip()) not in permitidas:
                         continue
+                ZONA['filas_en_zona'] += 1
                 desc = norm(r[idesc])
                 precio = num(r[ipre])
                 if not precio or precio <= 0:
@@ -173,7 +185,9 @@ def procesar_zip(zf, R, muestras):
                 for k, rg in R.items():
                     if not any(p.search(desc) for p in rg['inc']):
                         continue
+                    dg(k, 'coincide')
                     if rg['exc'] and rg['exc'].search(desc):
+                        dg(k, 'excluido', desc[:70])
                         continue
                     if k == 'huevos':
                         n = unidades_huevo(desc)
@@ -185,9 +199,12 @@ def procesar_zip(zf, R, muestras):
                         if g is None and rg['tipo'] == 'w':
                             g = 1000  # suelto: se asume precio por kilo
                     if not g or g <= 0:
+                        dg(k, 'sin_peso', desc[:70])
                         continue
                     if rg['peso'] and not (rg['peso'][0] <= g <= rg['peso'][1]):
+                        dg(k, 'peso_fuera_de_rango', f'{desc[:55]} ({g:.0f} g)')
                         continue
+                    dg(k, 'ok', f'{desc[:55]} | {g:.0f} g | ${precio:.0f} | ${precio / g * 1000:.0f}/kg')
                     muestras.setdefault(k, []).append(precio / g * 1000)
             except (IndexError, ValueError):
                 continue
@@ -298,6 +315,20 @@ def main():
     print(f'Filas leídas: {filas}')
     if filas == 0:
         raise RuntimeError('No pude leer ninguna fila de productos: el formato del archivo cambió.')
+    print(f'Filas dentro de la zona ({", ".join(sorted(PROVINCIAS))}): {ZONA["filas_en_zona"]}')
+    print('--- Diagnóstico por ingrediente ---')
+    for k in ing:
+        d = DIAG.get(k)
+        if not d:
+            print(f'{k}: ninguna fila coincide con el nombre')
+            continue
+        print(f'{k}: coincide={d["coincide"]} excluido={d["excluido"]} sin_peso={d["sin_peso"]} peso_fuera={d["peso_fuera_de_rango"]} ok={d["ok"]}')
+        for e in d['ejemplos']:
+            print('     ok  ', e)
+        if d['ok'] == 0:
+            for e in d['descartados']:
+                print('     perdido', e)
+    print('--- Fin del diagnóstico ---')
     items, avisos = resumir(muestras, ing, previo)
     reales = sum(1 for v in items.values() if v['fuente'] == 'precios_claros')
     if reales == 0:
