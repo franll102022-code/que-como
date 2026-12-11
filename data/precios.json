@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "origen": "precios_claros",
  "nota": "20 de 29 precios salen de Precios Claros (AR-B, AR-C); el resto son de referencia.",
  "items": {
@@ -28,19 +28,22 @@
    "precio_kg": 19990,
    "fuente": "precios_claros",
    "muestras": 27,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-09"
   },
   "paleta": {
    "precio_kg": 14272,
    "fuente": "precios_claros",
    "muestras": 44,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "asado": {
    "precio_kg": 19990,
    "fuente": "precios_claros",
    "muestras": 17,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-09"
   },
   "merluza": {
    "precio_kg": 14500,
@@ -53,7 +56,8 @@
    "precio_kg": 19759,
    "fuente": "precios_claros",
    "muestras": 9,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-09"
   },
   "huevos": {
    "precio_kg": 11000,
@@ -73,7 +77,8 @@
    "precio_kg": 4390,
    "fuente": "precios_claros",
    "muestras": 280,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "polenta": {
    "precio_kg": 2800,
@@ -86,55 +91,64 @@
    "precio_kg": 4863,
    "fuente": "precios_claros",
    "muestras": 49,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "papa": {
    "precio_kg": 2490,
    "fuente": "precios_claros",
    "muestras": 24,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-09"
   },
   "zapallo": {
    "precio_kg": 5490,
    "fuente": "precios_claros",
    "muestras": 48,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "zanahoria": {
    "precio_kg": 3990,
    "fuente": "precios_claros",
    "muestras": 30,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "cebolla": {
    "precio_kg": 4490,
    "fuente": "precios_claros",
    "muestras": 26,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-09"
   },
   "tomate": {
    "precio_kg": 5990,
    "fuente": "precios_claros",
    "muestras": 65,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "morron": {
    "precio_kg": 9990,
    "fuente": "precios_claros",
    "muestras": 55,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "acelga": {
    "precio_kg": 9416,
    "fuente": "precios_claros",
    "muestras": 34,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "lechuga": {
    "precio_kg": 3990,
    "fuente": "precios_claros",
    "muestras": 56,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "tomate_tri": {
    "precio_kg": 3269,
@@ -147,31 +161,36 @@
    "precio_kg": 7998,
    "fuente": "precios_claros",
    "muestras": 41,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "pan_rallado": {
    "precio_kg": 4020,
    "fuente": "precios_claros",
    "muestras": 199,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "harina": {
    "precio_kg": 1365,
    "fuente": "precios_claros",
    "muestras": 59,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "aceite": {
    "precio_kg": 5193,
    "fuente": "precios_claros",
    "muestras": 121,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "leche": {
    "precio_kg": 2523,
    "fuente": "precios_claros",
    "muestras": 86,
-   "confianza": "alta"
+   "confianza": "alta",
+   "fecha_dato": "2026-12-09"
   },
   "muzzarella": {
    "precio_kg": 16500,
@@ -184,7 +203,8 @@
    "precio_kg": 12244,
    "fuente": "precios_claros",
    "muestras": 11,
-   "confianza": "media"
+   "confianza": "media",
+   "fecha_dato": "2026-12-09"
   }
  }
 }
